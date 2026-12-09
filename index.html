@@ -1,98 +1,326 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DJoan - Developer Portfolio</title>
-    <link rel="stylesheet" href="static/css/style.css">
+    <meta name="description" content="Portfólio de Joan Diniz — Desenvolvedor, Graduando em Ciência da Computação e Especialista em TI.">
+    <title>Dev. Joan | Desenvolvedor & TI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="./static/css/style.css">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1><span class="highlight">Dev. </span>Joan</h1>
-            <nav>
-                <a href="#about" class="btn" >Resumo</a>
-                <a href="https://github.com/Joan-Diniz" class="btn" target="_blank">Portfólio</a>
-                <a href="#socials" class="btn" >Redes Sociais</a>
+    <header class="navbar" id="navbar">
+        <div class="container nav-wrapper">
+            <a href="#inicio" class="logo">Dev<span>.Joan</span></a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+                <a href="./static/docs/Curriculo_Joan_Pablo_Analista_TI.pdf" class="btn btn-primary btn-sm" download>
+                    <i class="fas fa-download"></i> Baixar CV
+                </a>
             </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <h2>Olá!<br><span>Sou Desenvolvedor</span></h2>
-                <p>Eu transformo o complexo em simples.</p>
-                <a href="https://www.linkedin.com/in/joan-diniz-/" class="btn" target="_blank">Entre em contato comigo</a>
-            </div>
-        </div>
-    </section>
+    <main>
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text reveal">
+                    <span class="eyebrow"><span class="dot"></span> Disponível para projetos e oportunidades</span>
+                    <h1>Olá, eu sou<br><span class="gradient-text">Joan Diniz</span></h1>
+                    <p class="typing-line">
+                        <span class="mono-prefix">&gt;</span>
+                        <span id="typewriter"></span><span class="cursor">|</span>
+                    </p>
+                    <p class="hero-desc">
+                        Transformo problemas complexos em software rápido, interfaces intuitivas e infraestrutura estável.
+                    </p>
 
-    <section id="about" class="about">
-        <div class="container">
-            <div class="about-content animate-on-scroll">
-                <img src="static/image/foto_para_perfil.png" alt="Imagem de Perfil">
-                <div class="text">
-                    <h3>Quem sou eu ?</h3>
-                    <p>Sou Joan Diniz desenvolvedor e designer.</p>
-                    <p>Sempre foco em responsividade e alto desempenho, principalmente na experiência intuitiva do usuário e em tendências do mercado.</p>
-                    <ul>
-                        <li><strong>Nome:</strong> Joan Diniz</li>
-                        <li><strong>Idade:</strong> 24</li>
-                        <li><strong>Local:</strong> Goiás, Brasil</li>
-                        <li><strong>Email:</strong> joanpsd@gmail.com</li>
-                    </ul>
-                    <a href="#" class="btn">Download CV</a>
+                    <div class="hero-actions">
+                        <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                        <a href="./static/docs/Curriculo_Joan_Pablo_Analista_TI.pdf" class="btn btn-outline" download>
+                            <i class="far fa-file-pdf"></i> Meu Currículo
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/Joan-Diniz" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/joan-diniz-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/_joandiniz_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/5564984251462?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vi%20seu%20portf%C3%B3lio." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="avatar-glow"></div>
+                    <div class="avatar-ring">
+                        <img src="./static/image/foto_para_perfil.png" alt="Foto de perfil de Joan Diniz">
+                    </div>
+                    <div class="floating-badge badge-top">
+                        <i class="fas fa-terminal"></i>
+                        <div>
+                            <strong>Ciência da Computação</strong>
+                            <span>IF Goiano</span>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-bottom">
+                        <i class="fas fa-microchip"></i>
+                        <div>
+                            <strong>Dev &amp; Infra TI</strong>
+                            <span>Software &amp; Hardware</span>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="services">
-        <div class="container">
-            <h3 class="animate-on-scroll">Meus Serviços</h3>
-            <div class="services-grid">
-                <div class="service-card animate-on-scroll"><i class="fas fa-code"></i><p>Desenvolvimento Web e Mobile</p></div>
-                <div class="service-card animate-on-scroll"><i class="fas fa-cube"></i><p>Desing e Modelagem 3D</p></div>
-                <div class="service-card animate-on-scroll"><i class="fas fa-lightbulb"></i><p>Tendências de Desing</p></div>
-                <div class="service-card animate-on-scroll"><i class="fas fa-headset"></i><p>Suporte ao Cliente</p></div>
-                <div class="service-card animate-on-scroll"><i class="fas fa-pencil-ruler"></i><p>Criação de Logo</p></div>
-                <div class="service-card animate-on-scroll"><i class="fas fa-chart-line"></i><p>Marketing</p></div>
-                <div class="service-card animate-on-scroll"><i class="fas fa-palette"></i><p>Desing Gráfico</p></div>
+        <!-- FAIXA DE TECNOLOGIAS -->
+        <section class="tech-strip" aria-label="Tecnologias principais">
+            <div class="container tech-list">
+                <span>Python</span>
+                <span>Java</span>
+                <span>Flutter &amp; Dart</span>
+                <span>HTML5 &amp; CSS3</span>
+                <span>JavaScript</span>
+                <span>YOLO / OpenCV</span>
+                <span>Windows &amp; Redes</span>
+                <span>Git &amp; GitHub</span>
+            </div>
+        </section>
+
+        <!-- SOBRE MIM -->
+        <section id="sobre" class="section about">
+            <div class="container about-grid">
+                <div class="about-highlights reveal">
+                    <div class="highlight-item">
+                        <span class="highlight-icon"><i class="fas fa-laptop-code"></i></span>
+                        <div>
+                            <h4>Desenvolvimento Web &amp; Mobile</h4>
+                            <p>Aplicações responsivas, APIs REST e interfaces modernas com foco em desempenho.</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon"><i class="fas fa-network-wired"></i></span>
+                        <div>
+                            <h4>Infraestrutura, Redes &amp; Hardware</h4>
+                            <p>Diagnóstico avançado de sistemas Windows, redes locais e otimização de máquinas.</p>
+                        </div>
+                    </div>
+                    <div class="highlight-item">
+                        <span class="highlight-icon"><i class="fas fa-eye"></i></span>
+                        <div>
+                            <h4>Automação &amp; Visão Computacional</h4>
+                            <p>Treinamento de modelos de IA aplicados a problemas reais de operação.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text reveal">
+                    <span class="section-tag">Sobre Mim</span>
+                    <h2>Quem sou eu</h2>
+                    <p>
+                        Sou <strong>Joan Pablo Santos Diniz</strong>, graduando em Bacharelado em Ciência da Computação pelo <strong>IF Goiano</strong>, desenvolvedor e entusiasta de hardware e design digital.
+                    </p>
+                    <p>
+                        Combino base técnica sólida em algoritmos, sistemas operacionais e redes com olhar voltado para experiência do usuário — entregando desde aplicativos e páginas modernas até soluções de visão computacional e suporte técnico.
+                    </p>
+
+                    <div class="metrics-row">
+                        <div class="metric">
+                            <strong>IF Goiano</strong>
+                            <span>Ciência da Computação</span>
+                        </div>
+                        <div class="metric">
+                            <strong>Full Stack</strong>
+                            <span>Web, Mobile &amp; IA</span>
+                        </div>
+                        <div class="metric">
+                            <strong>Goiás, BR</strong>
+                            <span>Remoto &amp; Presencial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVIÇOS (GRADE 3x2 SIMÉTRICA) -->
+        <section id="servicos" class="section services">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">O Que Eu Faço</span>
+                    <h2>Serviços &amp; Especialidades</h2>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="card-icon"><i class="fas fa-code"></i></div>
+                        <h3>Desenvolvimento Web &amp; Mobile</h3>
+                        <p>Landing pages de alta conversão, sistemas web e aplicativos em Flutter com foco em performance.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="card-icon"><i class="fas fa-server"></i></div>
+                        <h3>Suporte Técnico &amp; Redes</h3>
+                        <p>Configuração de sistemas Windows, diagnóstico de hardware, redes locais e resolução de causa raiz.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="card-icon"><i class="fas fa-brain"></i></div>
+                        <h3>Visão Computacional &amp; Scripts</h3>
+                        <p>Modelos YOLO em Python para detecção automatizada e automação de rotinas técnicas.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="card-icon"><i class="fas fa-pen-nib"></i></div>
+                        <h3>UI Design &amp; Identidade Visual</h3>
+                        <p>Interfaces limpas, criação de logos e peças gráficas alinhadas ao posicionamento da marca.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="card-icon"><i class="fas fa-cube"></i></div>
+                        <h3>Design &amp; Modelagem 3D</h3>
+                        <p>Prototipagem, ajustes de peças personalizadas e impressão 3D com precisão funcional.</p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="card-icon"><i class="fas fa-gauge-high"></i></div>
+                        <h3>Otimização de Sistemas</h3>
+                        <p>Ajustes finos de hardware, BIOS, fluxo de trabalho e desempenho para estações de trabalho.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS COM FILTRO -->
+        <section id="projetos" class="section projects">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Portfólio</span>
+                    <h2>Projetos em Destaque</h2>
+                </div>
+
+                <div class="filter-bar reveal">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="ia">IA &amp; Dados</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile &amp; Games</button>
+                    <button class="filter-btn" data-filter="web">Web &amp; Sistemas</button>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal" data-category="ia">
+                        <div class="project-top">
+                            <span class="project-badge">TCC • Visão Computacional</span>
+                            <a href="https://github.com/Joan-Diniz" target="_blank" rel="noopener noreferrer" aria-label="Ver no GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>Detecção Automatizada de Sacas com YOLO</h3>
+                        <p>Modelo de visão computacional treinado para identificar e contabilizar sacas de grãos empilhadas em armazéns.</p>
+                        <div class="tag-list">
+                            <span>Python</span>
+                            <span>YOLO</span>
+                            <span>OpenCV</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="mobile">
+                        <div class="project-top">
+                            <span class="project-badge">Mobile • Game 2D</span>
+                            <a href="https://github.com/Joan-Diniz" target="_blank" rel="noopener noreferrer" aria-label="Ver no GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>Dragon Fire Clash</h3>
+                        <p>Jogo arcade 2D desenvolvido em Flutter com sprites em pixel art, trilha sonora, efeitos e ranking local.</p>
+                        <div class="tag-list">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>Flame</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="web">
+                        <div class="project-top">
+                            <span class="project-badge">SaaS • Full Stack</span>
+                            <a href="https://github.com/Joan-Diniz" target="_blank" rel="noopener noreferrer" aria-label="Ver no GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>Sistema de Gestão para Barbearia</h3>
+                        <p>Arquitetura de plataforma para agendamento de horários, controle operacional e integração de pagamentos via Pix.</p>
+                        <div class="tag-list">
+                            <span>Web</span>
+                            <span>API Pix</span>
+                            <span>Banco de Dados</span>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal" data-category="mobile">
+                        <div class="project-top">
+                            <span class="project-badge">Mobile • API REST</span>
+                            <a href="https://github.com/Joan-Diniz" target="_blank" rel="noopener noreferrer" aria-label="Ver no GitHub"><i class="fab fa-github"></i></a>
+                        </div>
+                        <h3>App Social com Autenticação REST</h3>
+                        <p>Aplicativo Android em Flutter com fluxo de login, consumo de API REST, feed dinâmico e navegação de comentários.</p>
+                        <div class="tag-list">
+                            <span>Flutter</span>
+                            <span>Dart</span>
+                            <span>REST API</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="projects-cta reveal">
+                    <a href="https://github.com/Joan-Diniz" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        <i class="fab fa-github"></i> Ver todos os repositórios no GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <section id="contato" class="section contact">
+            <div class="container">
+                <div class="contact-box reveal">
+                    <span class="section-tag">Contato</span>
+                    <h2>Vamos conversar sobre seu próximo projeto ou vaga?</h2>
+                    <p>Respondo rápido pelo WhatsApp, LinkedIn ou e-mail direto.</p>
+
+                    <div class="contact-actions">
+                        <a href="https://wa.me/5564984251462?text=Ol%C3%A1%2C%20tudo%20bem%3F%20Vi%20seu%20portf%C3%B3lio." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                            <i class="fab fa-whatsapp"></i> Chamar no WhatsApp
+                        </a>
+                        <a href="https://www.linkedin.com/in/joan-diniz-/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                        <button type="button" class="btn btn-outline" id="copyEmailBtn" data-email="joanpsd@gmail.com">
+                            <i class="far fa-copy"></i> Copiar E-mail
+                        </button>
+                    </div>
+                    <span class="copy-feedback" id="copyFeedback" aria-live="polite"></span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; <span id="year">2026</span> Joan Diniz. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Joan-Diniz" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/joan-diniz-/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://www.instagram.com/_joandiniz_/" target="_blank" rel="noopener noreferrer">Instagram</a>
             </div>
         </div>
-    </section>
+    </footer>
 
-    <section id="socials" class="socials">
-        <h2 class="animate-on-scroll">Redes Sociais</h2>
-        <div class="animate-on-scroll">
-          <a href="https://www.instagram.com/_joandiniz_/" class="btn" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
-          <a href="https://wa.me/5564984251462?text=Olá, Tudo Bom ?" class="btn" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
-          <a href="https://www.linkedin.com/in/joan-diniz-/" class="btn" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        </div>
-    </section>
-
-  <footer>
-    <p>&copy; 2024 Joan Diniz. Todos os direitos reservados.</p>
-  </footer>
-
-  <script>
-    const animatedElements = document.querySelectorAll('.animate-on-scroll');
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-            }
-        });
-    }, {
-        threshold: 0.1
-    });
-
-    animatedElements.forEach(element => {
-        observer.observe(element);
-    });
-  </script>
-
+    <script src="./static/js/script.js"></script>
 </body>
 </html>
